@@ -1,0 +1,31 @@
+sctid,fsn,termino_es,jerarquia,activo,version_verificada
+26604007,Complete blood count (procedure),Hemograma completo,procedure,true,20260701
+441689006,Measurement of total hemoglobin concentration (procedure),Medición de la concentración de hemoglobina total,procedure,true,20260701
+28317006,Hematocrit determination (procedure),Determinación del hematocrito,procedure,true,20260701
+14089001,Red blood cell count (procedure),Recuento de hematíes,procedure,true,20260701
+767002,White blood cell count (procedure),Recuento de leucocitos,procedure,true,20260701
+61928009,Platelet count (procedure),Recuento de plaquetas,procedure,true,20260701
+36048009,Glucose measurement (procedure),Medición de glucosa,procedure,true,20260701
+105010007,Urea measurement (procedure),Medición de urea,procedure,true,20260701
+70901006,Creatinine measurement (procedure),Medición de creatinina,procedure,true,20260701
+25197003,Sodium measurement (procedure),Medición de sodio,procedure,true,20260701
+59573005,Potassium measurement (procedure),Medición de potasio,procedure,true,20260701
+16254007,Lipid panel (procedure),Perfil lipídico,procedure,true,20260701
+77068002,Cholesterol measurement (procedure),Medición de colesterol,procedure,true,20260701
+17888004,High density lipoprotein measurement (procedure),Medición de lipoproteínas de alta densidad,procedure,true,20260701
+113079009,Low density lipoprotein cholesterol measurement (procedure),Medición de colesterol LDL,procedure,true,20260701
+14740000,Triglycerides measurement (procedure),Medición de triglicéridos,procedure,true,20260701
+43396009,Hemoglobin A1c measurement (procedure),Medición de hemoglobina A1c,procedure,true,20260701
+61167004,Thyroid stimulating hormone measurement (procedure),Medición de tirotropina,procedure,true,20260701
+34608000,Alanine aminotransferase measurement (procedure),Medición de alanina aminotransferasa,procedure,true,20260701
+45896001,Aspartate aminotransferase measurement (procedure),Medición de aspartato aminotransferasa,procedure,true,20260701
+359986008,"Bilirubin, total measurement (procedure)",Medición de bilirrubina total,procedure,true,20260701
+55235003,C-reactive protein measurement (procedure),Medición de proteína C reactiva,procedure,true,20260701
+489004,Ferritin measurement (procedure),Medición de ferritina,procedure,true,20260701
+69376001,"Urinalysis, glucose, qualitative (procedure)","Análisis de orina, glucosa, cualitativo",procedure,true,20260701
+57378007,"Protein measurement, urine (procedure)",Medición de proteínas en orina,procedure,true,20260701
+119297000,Blood specimen (specimen),Muestra de sangre,specimen,true,20260701
+119364003,Serum specimen (specimen),Muestra de suero,specimen,true,20260701
+122575003,Urine specimen (specimen),Muestra de orina,specimen,true,20260701
+10828004,Positive (qualifier value),Positivo,qualifier value,true,20260701
+260385009,Negative (qualifier value),Negativo,qualifier value,true,20260701

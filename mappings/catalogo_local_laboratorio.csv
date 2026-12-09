@@ -1,0 +1,26 @@
+codigo_local,descripcion_local,tipo,codigo_panel,muestra_local,tipo_valor_hl7,unidad_ucum,rango_ref_bajo,rango_ref_alto
+HEMOG,Hemograma completo,panel,,SAN,,,,
+HB,Hemoglobina,prueba,HEMOG,SAN,NM,g/dL,12.0,17.5
+HTO,Hematocrito,prueba,HEMOG,SAN,NM,%,36,52
+HEMAT,Recuento de hematíes,prueba,HEMOG,SAN,NM,10*6/uL,4.0,5.9
+LEUC,Recuento de leucocitos,prueba,HEMOG,SAN,NM,10*3/uL,4.0,11.0
+PLAQ,Recuento de plaquetas,prueba,HEMOG,SAN,NM,10*3/uL,150,400
+GLU,Glucosa,prueba,,SUE,NM,mg/dL,70,110
+UREA,Urea,prueba,,SUE,NM,mg/dL,15,50
+CREA,Creatinina,prueba,,SUE,NM,mg/dL,0.6,1.3
+NA,Sodio,prueba,,SUE,NM,mmol/L,135,145
+K,Potasio,prueba,,SUE,NM,mmol/L,3.5,5.1
+PLIP,Perfil lipídico,panel,,SUE,,,,
+COL,Colesterol total,prueba,PLIP,SUE,NM,mg/dL,,200
+HDL,Colesterol HDL,prueba,PLIP,SUE,NM,mg/dL,40,
+LDL,Colesterol LDL (calculado),prueba,PLIP,SUE,NM,mg/dL,,130
+TG,Triglicéridos,prueba,PLIP,SUE,NM,mg/dL,,150
+HBA1C,Hemoglobina glicada (HbA1c),prueba,,SAN,NM,%,4.0,5.7
+TSH,Tirotropina (TSH),prueba,,SUE,NM,m[IU]/L,0.4,4.0
+ALT,Alanina aminotransferasa (ALT/GPT),prueba,,SUE,NM,U/L,7,40
+AST,Aspartato aminotransferasa (AST/GOT),prueba,,SUE,NM,U/L,8,40
+BILT,Bilirrubina total,prueba,,SUE,NM,mg/dL,0.2,1.2
+PCR,Proteína C reactiva,prueba,,SUE,NM,mg/L,,5
+FERR,Ferritina,prueba,,SUE,NM,ng/mL,20,300
+GLUO,Glucosa en orina (tira reactiva),prueba,,ORI,CE,,,
+PROTO,Proteínas en orina (tira reactiva),prueba,,ORI,CE,,,

@@ -1,0 +1,31 @@
+sistema_origen,dominio,codigo_local,descripcion_local,sctid,termino_snomed,equivalencia,loinc,notas
+LAB-SIM,prueba,HEMOG,Hemograma completo,26604007,Complete blood count (procedure),equivalent,58410-2,
+LAB-SIM,prueba,HB,Hemoglobina,441689006,Measurement of total hemoglobin concentration (procedure),wider,718-7,SNOMED no fija la muestra; se completa con el mapeo de SAN
+LAB-SIM,prueba,HTO,Hematocrito,28317006,Hematocrit determination (procedure),wider,4544-3,SNOMED no fija la muestra; se completa con el mapeo de SAN
+LAB-SIM,prueba,HEMAT,Recuento de hematíes,14089001,Red blood cell count (procedure),wider,789-8,SNOMED no fija la muestra; se completa con el mapeo de SAN
+LAB-SIM,prueba,LEUC,Recuento de leucocitos,767002,White blood cell count (procedure),wider,6690-2,SNOMED no fija la muestra; se completa con el mapeo de SAN
+LAB-SIM,prueba,PLAQ,Recuento de plaquetas,61928009,Platelet count (procedure),wider,777-3,SNOMED no fija la muestra; se completa con el mapeo de SAN
+LAB-SIM,prueba,GLU,Glucosa,36048009,Glucose measurement (procedure),wider,2345-7,"Existe 22569008 (Glucose measurement, serum); se usa el genérico + muestra"
+LAB-SIM,prueba,UREA,Urea,105010007,Urea measurement (procedure),wider,3091-6,"Existe 273967009 (Serum urea measurement); se usa el genérico + muestra. LOINC de urea, no de BUN"
+LAB-SIM,prueba,CREA,Creatinina,70901006,Creatinine measurement (procedure),wider,2160-0,"Existe 113075003 (Creatinine measurement, serum); se usa el genérico + muestra"
+LAB-SIM,prueba,NA,Sodio,25197003,Sodium measurement (procedure),wider,2951-2,"Existe 104934005 (Sodium measurement, serum); se usa el genérico + muestra"
+LAB-SIM,prueba,K,Potasio,59573005,Potassium measurement (procedure),wider,2823-3,Existe 271236005 (Serum potassium measurement); se usa el genérico + muestra
+LAB-SIM,prueba,PLIP,Perfil lipídico,16254007,Lipid panel (procedure),equivalent,24331-1,
+LAB-SIM,prueba,COL,Colesterol total,77068002,Cholesterol measurement (procedure),wider,2093-3,Colesterol total; SNOMED no fija la muestra
+LAB-SIM,prueba,HDL,Colesterol HDL,17888004,High density lipoprotein measurement (procedure),wider,2085-9,"El concepto SNOMED es HDL en general, no colesterol HDL; existe 166832000 (Serum HDL cholesterol measurement) como alternativa más precisa"
+LAB-SIM,prueba,LDL,Colesterol LDL (calculado),113079009,Low density lipoprotein cholesterol measurement (procedure),wider,13457-7,SNOMED no distingue LDL calculado de LDL directo; LOINC sí (13457-7 = calculado)
+LAB-SIM,prueba,TG,Triglicéridos,14740000,Triglycerides measurement (procedure),wider,2571-8,SNOMED no fija la muestra
+LAB-SIM,prueba,HBA1C,Hemoglobina glicada (HbA1c),43396009,Hemoglobin A1c measurement (procedure),equivalent,4548-4,
+LAB-SIM,prueba,TSH,Tirotropina (TSH),61167004,Thyroid stimulating hormone measurement (procedure),wider,3016-3,Existe 313440008 (Serum TSH measurement); se usa el genérico + muestra
+LAB-SIM,prueba,ALT,Alanina aminotransferasa (ALT/GPT),34608000,Alanine aminotransferase measurement (procedure),wider,1742-6,SNOMED no fija la muestra
+LAB-SIM,prueba,AST,Aspartato aminotransferasa (AST/GOT),45896001,Aspartate aminotransferase measurement (procedure),wider,1920-8,Existe 250641004 (AST serum measurement); se usa el genérico + muestra
+LAB-SIM,prueba,BILT,Bilirrubina total,359986008,"Bilirubin, total measurement (procedure)",wider,1975-2,Existe 313840000 (Serum total bilirubin measurement); se usa el genérico + muestra
+LAB-SIM,prueba,PCR,Proteína C reactiva,55235003,C-reactive protein measurement (procedure),wider,1988-5,SNOMED no fija la muestra
+LAB-SIM,prueba,FERR,Ferritina,489004,Ferritin measurement (procedure),wider,2276-4,Existe 269821003 (Serum ferritin measurement); se usa el genérico + muestra
+LAB-SIM,prueba,GLUO,Glucosa en orina (tira reactiva),69376001,"Urinalysis, glucose, qualitative (procedure)",equivalent,25428-4,Cualitativo en orina; el método (tira reactiva) solo lo recoge LOINC
+LAB-SIM,prueba,PROTO,Proteínas en orina (tira reactiva),57378007,"Protein measurement, urine (procedure)",wider,20454-5,SNOMED no indica que sea cualitativo ni por tira reactiva
+LAB-SIM,muestra,SAN,Sangre total,119297000,Blood specimen (specimen),equivalent,,
+LAB-SIM,muestra,SUE,Suero,119364003,Serum specimen (specimen),equivalent,,
+LAB-SIM,muestra,ORI,Orina,122575003,Urine specimen (specimen),equivalent,,
+LAB-SIM,resultado,POS,Positivo,10828004,Positive (qualifier value),equivalent,,
+LAB-SIM,resultado,NEG,Negativo,260385009,Negative (qualifier value),equivalent,,
