@@ -1,0 +1,71 @@
+# Fase 1: entorno de la pasarela HL7 v2 -> FHIR R4
+#   postgres : una instancia con dos bases de datos (hapi y oie)
+#   hapi     : servidor FHIR R4 (HAPI FHIR JPA Server)  -> http://localhost:8080/fhir
+#   oie      : Open Integration Engine 4.5.2 (fork libre de Mirth Connect)
+#              Administrador: https://localhost:8443  (admin / admin la primera vez)
+#              Listener MLLP para la fase 2: localhost:6661
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      HAPI_DB: ${HAPI_DB}
+      HAPI_DB_USER: ${HAPI_DB_USER}
+      HAPI_DB_PASSWORD: ${HAPI_DB_PASSWORD}
+      OIE_DB: ${OIE_DB}
+      OIE_DB_USER: ${OIE_DB_USER}
+      OIE_DB_PASSWORD: ${OIE_DB_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  hapi:
+    image: hapiproject/hapi:v9.0.0-1
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      spring.datasource.url: jdbc:postgresql://postgres:5432/${HAPI_DB}
+      spring.datasource.username: ${HAPI_DB_USER}
+      spring.datasource.password: ${HAPI_DB_PASSWORD}
+      spring.datasource.driverClassName: org.postgresql.Driver
+      spring.jpa.properties.hibernate.dialect: ca.uhn.fhir.jpa.model.dialect.HapiFhirPostgresDialect
+      hapi.fhir.fhir_version: R4
+    ports:
+      - "8080:8080"
+
+  oie:
+    image: openintegrationengine/engine:4.5.2-ubuntu-jre
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      DATABASE: postgres
+      DATABASE_URL: jdbc:postgresql://postgres:5432/${OIE_DB}
+      DATABASE_USERNAME: ${OIE_DB_USER}
+      DATABASE_PASSWORD: ${OIE_DB_PASSWORD}
+      DATABASE_MAX_CONNECTIONS: 20
+      DATABASE_MAX_RETRY: 5
+      DATABASE_RETRY_WAIT: 10000
+      VMOPTIONS: -Xmx512m
+    volumes:
+      - oie-appdata:/opt/engine/appdata
+    ports:
+      - "8443:8443"   # Administrator / API REST
+      - "6661:6661"   # MLLP (canal HL7 v2 de la fase 2)
+
+volumes:
+  pgdata:
+  oie-appdata:
