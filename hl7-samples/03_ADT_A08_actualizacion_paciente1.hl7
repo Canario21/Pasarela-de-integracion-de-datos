@@ -1,0 +1,4 @@
+MSH|^~\&|HIS_SIM|HOSP_DEMO|MIRTH|PASARELA|20261203120000||ADT^A08^ADT_A01|MSG00003|P|2.5|||AL|NE|ESP|UNICODE UTF-8
+EVN|A08|20261203120000|||ADMISION^Garcia^Lucia
+PID|1||NHC100234^^^HOSP_DEMO^MR~SIM0000000001^^^SCS^JHN||Perez Lopez^Maria^^^^^L||19780315|F|||Calle Leon y Castillo 200 4A^^Las Palmas de Gran Canaria^Las Palmas^35004^ESP^H||^PRN^PH^^^^928000099~^NET^Internet^maria.perez@example.org|||M
+PV1|1|I|MED^101^A^HOSP_DEMO||||12345^Santana^Jose^^^Dr.|||MED||||7|||12345^Santana^Jose^^^Dr.|IN|VIS0001|||||||||||||||||||||||||20261201082500

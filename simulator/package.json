@@ -1,0 +1,14 @@
+{
+  "name": "hl7-mllp-simulator",
+  "version": "0.1.0",
+  "description": "Emisor MLLP de mensajes HL7 v2 de ejemplo (sistema origen simulado)",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "send": "node send.js ../hl7-samples",
+    "mock": "node mock-receiver.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "MIT"
+}
